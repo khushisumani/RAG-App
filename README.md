@@ -2,8 +2,6 @@
 
 A full-stack AI application that lets you upload any PDF and have a conversation with it using Retrieval-Augmented Generation (RAG).
 
-![DocMind](https://img.shields.io/badge/LangChain-RAG-blue) ![Flask](https://img.shields.io/badge/Backend-Flask-green) ![React](https://img.shields.io/badge/Frontend-React-61DAFB) ![FAISS](https://img.shields.io/badge/VectorStore-FAISS-orange)
-
 ## How It Works
 
 ```
